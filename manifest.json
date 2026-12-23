@@ -1,0 +1,9 @@
+{
+  "name": "Shift Duty",
+  "short_name": "Shift Duty",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1f0",
+  "theme_color": "#0a5c66",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
